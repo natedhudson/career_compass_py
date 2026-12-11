@@ -187,7 +187,7 @@ You don't need to have everything figured out before you start exploring new opp
 
 Sometimes asking the right questions is what helps the answers become clear.
 
-""")
+Let's explore it together and see what stands out to you.""")
         
     elif answer == "2":
         user_profile["Work_life_balance"] += 5
