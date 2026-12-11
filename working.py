@@ -678,7 +678,7 @@ Let's keep exploring and see what stands out to you.
         print()
 
         if need == "1":
-            user_profile["Well_being"] = "burnout"
+            user_needs["Well_being"] = "burnout"
 
             print("""
 
@@ -693,7 +693,7 @@ Let's explore what a healthier balance might look like for you.
 """)
 
         elif need == "2":
-            user_profile["Well_being"] = "stress"
+            user_needs["Well_being"] = "stress"
 
             print("""
 
@@ -708,7 +708,7 @@ Let's explore what that might look like for you.
 """)
 
         elif need == "3":
-            user_profile["Well_being"] = "mental_health"
+            user_needs["Well_being"] = "mental_health"
 
             print("""
 
@@ -723,7 +723,7 @@ Let's explore what that might look like for you.
 """)
 
         elif need == "4":
-            user_profile["Well_being"] = "physical_health"
+            user_needs["Well_being"] = "physical_health"
 
             print("""
 
@@ -738,7 +738,7 @@ Let's explore what that might look like for you.
 """)
             
         elif need == "5":
-            user_profile["Well_being"] = "exhaustion"
+            user_needs["Well_being"] = "exhaustion"
 
             print("""
 
@@ -753,7 +753,7 @@ Let's explore what that might look like for you.
 """)
 
         elif need =="6":
-            user_profile["Well_being"] = "unclear"
+            user_needs["Well_being"] = "unclear"
 
             print("""
             
