@@ -354,7 +354,7 @@ That can be difficult.
 
 Knowing that your work is making a positive difference can give even challenging days a greater sense of purpose.
 
-When that feeling is missing. it's natural to start looking for something that feels more impactful.
+When that feeling is missing, it's natural to start looking for something that feels more impactful.
 
 Let's explore what that might look like for you.
 
@@ -430,10 +430,10 @@ Let's keep exploring and see what resonates with you.
         print("Let's take a look at what's causing the most uncertainty right now.")
         print("""
     
-1. I'm not sure my industry has a strong future
+1. I'm not sure my field has a strong future
 2. I don't have a clear picture of where my career is headed
 3. I worry my skills may become outdated or less marketable
-4. I'm concerned about my financial future
+4. I'm worried about my long-term financial stability
 5. I worry about layoffs or unexpected job changes
 6. I'm not sure
 
@@ -449,20 +449,92 @@ Let's keep exploring and see what resonates with you.
         if need == "1":
             user_needs["Job_security"] = "future_viability"
 
+            print("""
+            
+That can be a difficult uncertainty to carry.
+
+It's hard to feel confident about your future when you're not sure what the future of your field looks like.
+
+You shouldn't have to feel like you're building your future on uncertain ground.
+
+Let's take a look at what might help you feel more secure moving forward.
+
+""")
+                        
         elif need == "2":
             user_needs["Job_security"] = "career_direction"
 
+            print("""
+
+That makes a lot of sense.
+
+It's hard to feel confident about the future when you're not sure where your current path is leading.
+
+A clear sense of direction can make even difficult decisions feel more manageable.
+
+Let's explore what that direction might look like for you.
+
+""")
+              
         elif need == "3":
             user_needs["Job_security"] = "marketable_skills"
+
+            print("""
+
+That can be an unsettling feeling.
+
+When things are changing around us, it's natural to wonder whether we're keeping up.
+
+The good news is that skills can evolve, and many of the strengths you've already developed may be more valuable than you realize.
+
+Let's take a look at what might help you feel more confident about what's ahead.
+
+""")
 
         elif need == "4":
             user_needs["Job_security"] = "financial_stability"
 
+            print("""
+
+That can be stressful.
+
+When financial concerns are weighing on your mind, it's not always easy to focus on what's next.
+
+It's understandable to want a future that feels more secure and predictable.
+
+Let's explore what might help create that sense of stability.
+
+""")
+
         elif need == "5":
             user_needs["Job_security"] = "employment_stability"
 
+            print("""
+
+That can be a difficult uncertainty to carry.
+
+When you're worried about layoffs or unexpected changes, it can be hard to feel fully confident about the future.
+
+It's completely understandable to want a stronger sense of stability and control.
+
+Let's see what might help you feel more secure moving forward.
+
+""")
+
         elif need == "6":
             user_needs["Job_security"] = "unclear"
+
+            print("""
+
+That's completely okay.
+
+Sometimes we know something feels uncertain long before we understand exactly why.
+
+Part of this process is turning that uncertainty into clarity, one step at a time.
+
+Let's keep exploring and see what we discover together.
+
+""")
 
     elif answer == "5":
         user_profile["Growth"] += 5
@@ -472,7 +544,117 @@ Let's keep exploring and see what resonates with you.
         print("Sometimes outgrowing a role is a sign that it's time to start looking toward the next horizon.")
         print()
         print("Let's see what's making you feel ready for that next step.")
+        print("""
+
+1. I don't feel challenged anymore
+2. There aren't enough opportunities to grow where I am
+3. I've stopped learning new things
+4. I don't have enough opportunities to take on more responsibility
+5. I don't feel like I'm reaching my full potential
+6. I'm not sure
+
+""")
+
+        need = get_valid_input(
+            ["1", "2", "3", "4", "5", "6"],
+            "Please enter a valid option (1-6)."
+        )
+
         print()
+
+        if need == "1":
+            user_needs["Growth"] = "lack_of_challenge"
+
+            print("""
+
+That can be a strong signal that you're ready for something new.
+
+Growth often happens when we're challenged, learning, and pushing beyond what feels familiar.
+
+When work no longer provides that challenge, it's natural to start looking for the next opportunity to grow.
+
+Let's explore what that next challenge might look like for you.
+
+""")
+
+        elif need == "2":
+            user_needs["Growth"] = "growth_opportunities"
+
+            print("""
+
+That can be frustrating.
+
+It's difficult to stay excited about your future when you feel like you've run out of room to grow.
+
+Wanting new opportunities doesn't mean you're unhappy where you are. It often means you're ready for something more.
+
+Let's explore what that next step might look like for you.
+
+""")
+
+        elif need == "3":
+            user_needs["Growth"] = "skill_development"
+
+            print("""
+
+That makes a lot of sense.
+
+Many people feel energized when they're learning, improving, and discovering new things.
+
+When that growth slows down, it's natural to start wondering whether there's another challenge waiting around the corner.
+
+Let's explore what that next opportunity to learn might look like for you.
+
+""")
+
+        elif need == "4":
+            user_needs["Growth"] = "leadership_growth"
+
+            print("""
+
+That can be frustrating.
+
+Many people reach a point where they're ready to take on more responsibility, but their current role doesn't leave much room to grow.
+
+Wanting greater responsibility is often a sign that you're ready for new challenges and opportunities.
+
+Let's explore where that growth might lead next.
+
+""")
+        
+        elif need == "5":
+            user_needs["Growth"] = "untapped_potential"
+
+            print("""
+
+That makes a lot of sense.
+
+Few things are more frustrating than feeling like you have more to offer than your current role allows.
+
+Recognizing your potential is often the first step toward finding new opportunities to use it.
+
+Let's explore what that next level of growth might look like for you.
+
+""")
+
+        elif need == "6":
+            user_needs["Growth"] = "unclear"
+
+            print("""
+
+That's completely okay.
+
+You don't need to have your next step completely figured out to know you're ready for one.
+
+Many people realize they've outgrown a role long before they know exactly what they want to do next.
+
+Let's keep exploring and see what stands out to you.
+
+""")
+
+
+
+
 
     elif answer == "6":
         user_profile["Well_being"] += 5
