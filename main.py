@@ -87,6 +87,7 @@ Recognizing your potential is often the first step toward something bigger.
 
 Let's see what's standing between you and the opportunities you're looking for.
 
+
 1. I don't know what careers pay more
 2. I don't have the right skills
 3. I don't know what opportunities are available
@@ -649,5 +650,119 @@ You don't need to have your next step completely figured out to know you're read
 Many people realize they've outgrown a role long before they know exactly what they want to do next.
 
 Let's keep exploring and see what stands out to you.
+
+""")
+
+    elif answer == "6":
+        user_profile["Well_being"] += 5
+
+        print("That can be difficult to carry day after day.")
+        print()
+        print("Work is only one part of life, and it shouldn't come at the expense of your well-being.")
+        print()
+        print("Let's take a look at what's affecting you the most.")
+        print("""
+
+1. I'm feeling burned out
+2. Work is causing me too much stress
+3. My mental health is suffering
+4. My physical health is suffering
+5. I'm constantly exhausted
+6. I'm not sure
+
+""")
+
+        need = get_valid_input(["1", "2", "3", "4", "5", "6"],
+                               "Please enter a valid option (1-6).")        
+
+        print()
+
+        if need == "1":
+            user_profile["Well_being"] = "burnout"
+
+            print("""
+
+That can be incredibly draining.
+
+Burnout has a way of making even things we once enjoyed feel overwhelming.
+
+Recognizing it is often the first step toward making a positive change.
+
+Let's explore what a healthier balance might look like for you.
+
+""")
+
+        elif need == "2":
+            user_profile["Well_being"] = "stress"
+
+            print("""
+
+That can be difficult to carry.
+
+When stress becomes a constant part of your day, even small challenges can start feeling much bigger than they are.
+
+It's understandable to want a path that feels healthier and more sustainable.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need == "3":
+            user_profile["Well_being"] = "mental_health"
+
+            print("""
+
+That can be incredibly difficult.
+
+When work starts affecting your mental well-being, it can become harder to feel present, focused, and engaged in other parts of life.
+
+It's completely understandable to want something that feels healthier and more sustainable.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need == "4":
+            user_profile["Well_being"] = "physical_health"
+
+            print("""
+
+That can be difficult to ignore.
+
+Our physical well-being affects nearly every part of our lives, which is why it's important to pay attention when work begins taking a toll on it.
+
+It's completely understandable to want something that feels healthier and more sustainable.
+
+Let's explore what that might look like for you.
+
+""")
+            
+        elif need == "5":
+            user_profile["Well_being"] = "exhaustion"
+
+            print("""
+
+That can be incredibly draining.
+
+When exhaustion becomes a constant part of life, even everyday tasks can start feeling harder than they should.
+
+It's understandable to want something that leaves more room to recover and recharge.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need =="6":
+            user_profile["Well_being"] = "unclear"
+
+            print("""
+            
+That's completely okay.
+
+You don't need to have everything figured out to know that something isn't working the way it should.
+
+Part of this journey is understanding what's affecting your well-being and what might help improve it.
+
+Let's keep exploring and see what we discover together.
 
 """)
